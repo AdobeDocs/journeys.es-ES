@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Uso del diseñador de recorridos
 description: Más información sobre el uso del diseñador de recorridos
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2f001e42-46dd-48aa-b3dd-23bfdf97e1c7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1492'
+source-wordcount: '1493'
 ht-degree: 10%
-
 ---
-
 # Uso del diseñador de recorridos {#concept_m1g_5qt_52b}
 
 

@@ -3,13 +3,12 @@ product: adobe campaign
 title: Creación de un perfil de prueba
 description: Obtenga información acerca de la creación de perfiles de prueba
 exl-id: f1be46a8-04b9-4f40-b18e-9099099d2e1c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="Heredado" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '745'
+source-wordcount: '746'
 ht-degree: 11%
-
 ---
-
 # Creación de perfiles de prueba {#create-test-profiles}
 
 

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Eventos de calificación de segmentos
 description: Obtenga información sobre los eventos de calificación de segmentos
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: e8e54dbd-8178-4c70-907c-68eb4dc54da7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '854'
+source-wordcount: '855'
 ht-degree: 7%
-
 ---
-
 # Eventos de calificación de segmentos {#segment-qualification}
 
 

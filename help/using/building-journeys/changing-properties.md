@@ -2,14 +2,15 @@
 product: adobe campaign
 title: Cambio de las propiedades
 description: Obtenga información sobre cómo cambiar propiedades
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 06d26078-b9b8-4dc4-918d-0f2426d00f54
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 10%
+source-wordcount: '617'
+ht-degree: 11%
 ---
 # Cambio de las propiedades {#concept_prq_wqt_52b}
 

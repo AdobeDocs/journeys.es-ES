@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Acerca de la integración de las versiones 7 y 8 de Campaign
 description: Obtenga información acerca de la integración de las versiones 7 y 8 de Campaign
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '506'
-ht-degree: 21%
+source-wordcount: '507'
+ht-degree: 22%
 ---
 # Uso de Adobe Campaign v7/v8 {#integrating-with-adobe-campaign-classic}
 

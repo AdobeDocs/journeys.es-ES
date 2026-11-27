@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Versiones de recorridos
 description: Más información sobre las versiones de recorrido
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 554d1f60-5d46-4e75-afcb-8209b127c4cd
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '297'
+source-wordcount: '298'
 ht-degree: 76%
 ---
 # Versiones de recorridos{#concept_ldc_k55_zgb}

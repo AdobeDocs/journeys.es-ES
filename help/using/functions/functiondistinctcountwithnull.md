@@ -2,17 +2,16 @@
 product: adobe campaign
 title: distinctCountWithNull
 description: Obtenga información sobre la función distinctCountWithNull
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
 exl-id: b8380d30-160e-45c2-b187-34eb42845923
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '50'
-ht-degree: 32%
-
+source-wordcount: '51'
+ht-degree: 33%
 ---
-
 # distinctCountWithNull {#distinctCountWithNull}
 
 Cuenta el número de valores diferentes, incluidos los valores nulos.

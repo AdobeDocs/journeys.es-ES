@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Eventos de reacciones
 description: Más información sobre los eventos de reacción
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2f2a2905-1521-48d9-b593-9b31238282a5
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '475'
+source-wordcount: '476'
 ht-degree: 13%
 ---
 # Eventos de reacción {#section_dhx_gss_dgb}

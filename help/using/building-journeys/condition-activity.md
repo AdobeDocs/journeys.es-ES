@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Actividad de condición
 description: Más información sobre las actividades de condición
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 7b44edbe-9d05-4d67-8a64-2a0a553fcb92
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '891'
+source-wordcount: '892'
 ht-degree: 22%
 ---
 # Actividad de condición{#section_e2n_pft_dgb}

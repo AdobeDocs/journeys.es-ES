@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Actividad Finalizar
 description: Descubra más información sobre la actividad final
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: c2352bbe-f6a3-4815-9c43-2e170b3ba84c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '112'
+source-wordcount: '113'
 ht-degree: 83%
 ---
 # Actividad Finalizar{#section_vqp_4ft_dgb}

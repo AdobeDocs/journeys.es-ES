@@ -3,6 +3,7 @@ product: adobe campaign
 title: Descripción de API de límite
 description: Obtenga más información sobre la API de límite.
 products: journeys
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '639'
+source-wordcount: '640'
 ht-degree: 36%
 ---
 
@@ -165,7 +166,7 @@ Caso de uso n.º 3: **Anule la implementación y elimine una configuración de l
 
 Caso de uso n.º 4: **Eliminar una configuración de límite implementada.**
 
-En una sola llamada de API, puede anular la implementación y eliminar la configuración con el uso del parámetro forceDelete.
+En una sola llamada API, puede anular la implementación y eliminar la configuración con el uso del parámetro forceDelete.
 1. list
 1. eliminar, con el parámetro forceDelete
 

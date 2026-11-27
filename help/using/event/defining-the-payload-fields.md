@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Definición de los campos de carga útil
 description: Obtenga información sobre cómo definir los campos de carga útil
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '355'
+source-wordcount: '356'
 ht-degree: 20%
 ---
 # Definición de los campos de carga útil {#concept_yrw_3qt_52b}

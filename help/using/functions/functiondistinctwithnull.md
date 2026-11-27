@@ -2,17 +2,16 @@
 product: adobe campaign
 title: distinctWithNull
 description: Obtenga información sobre la función distinctWithNull
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
 exl-id: 65a904c1-14ff-42b3-8f03-abb97ef47625
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 5%
-
+source-wordcount: '170'
+ht-degree: 6%
 ---
-
 # distinctWithNull {#distinctWithNull}
 
 Devuelve los distintos valores u objetos de una lista determinada. Si la lista tiene al menos una entrada nula, aparecerá una entrada nula en la lista devuelta.

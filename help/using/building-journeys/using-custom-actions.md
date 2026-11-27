@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Uso de acciones personalizadas
 description: Más información sobre las actividades de acción
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 9996d1eb-ddef-46dd-aaa9-c37fa9deb2f9
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '306'
+source-wordcount: '307'
 ht-degree: 26%
 ---
 # Uso de acciones personalizadas {#section_f2c_hbg_nhb}
