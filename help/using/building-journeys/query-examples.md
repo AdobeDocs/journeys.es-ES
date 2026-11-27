@@ -2,11 +2,9 @@
 title: Ejemplos de consultas
 description: Ejemplos de consultas
 topic: Content Management
-role: User
-level: Intermediate
 exl-id: 07d25f8e-0065-4410-9895-ffa15d6447bb
 badge: label="Heredado" type="Informative"
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '1342'
 ht-degree: 6%

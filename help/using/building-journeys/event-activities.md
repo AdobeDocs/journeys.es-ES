@@ -3,11 +3,8 @@ product: adobe campaign
 title: Acerca de las actividades de eventos
 description: Más información sobre las actividades de eventos
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 3a4ff8b1-bbe7-47c8-9fba-defe4b1d5299
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '578'
 ht-degree: 10%

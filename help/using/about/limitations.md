@@ -3,23 +3,11 @@ product: adobe campaign
 title: Limitaciones de Journey Orchestration
 description: Más información sobre las limitaciones de Journey Orchestration
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Beginner
 exl-id: fef039ae-c04d-4198-a082-4be27710255f
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '638'
 ht-degree: 60%
