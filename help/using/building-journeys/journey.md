@@ -3,11 +3,8 @@ product: adobe campaign
 title: Acerca de la creación de recorridos
 description: Como usuario empresarial, aprenda a combinar actividades de eventos, orquestación y acciones para construir un recorrido.
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 540b5142-9323-4cc1-9b5a-3fa20a5945bf
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '618'
 ht-degree: 28%

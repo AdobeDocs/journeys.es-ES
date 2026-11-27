@@ -3,11 +3,8 @@ product: adobe campaign
 title: campos del recorrido
 description: campos del recorrido
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 4d0245de-a2cf-44c6-93d2-3309a3314e5e
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 52%

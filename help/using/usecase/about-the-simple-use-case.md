@@ -3,23 +3,11 @@ product: adobe campaign
 title: Acerca del caso de uso simple
 description: Descubra más información sobre el caso de uso sencillo del recorrido
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 11858c7a-fdb3-43a4-af28-0d5c23fa2468
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
-    internal-label: Intermediate
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '237'
 ht-degree: 36%

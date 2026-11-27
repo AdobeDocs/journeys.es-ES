@@ -3,11 +3,8 @@ product: adobe campaign
 title: Campos de identidad de eventos de journeySteps
 description: Campos de identidad de eventos de journeySteps
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 9c0ff38f-51dd-40bd-8c19-d142b9c23308
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '113'
 ht-degree: 58%

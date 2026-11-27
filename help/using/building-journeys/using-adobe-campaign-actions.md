@@ -3,11 +3,8 @@ product: adobe campaign
 title: Uso de acciones de Adobe Campaign
 description: Más información sobre las acciones de Adobe Campaign
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: b2e5c333-d0d8-4fe1-a6b8-5f2e6b3624a4
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '980'
 ht-degree: 11%

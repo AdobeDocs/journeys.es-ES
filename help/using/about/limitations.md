@@ -3,23 +3,11 @@ product: adobe campaign
 title: Limitaciones de Journey Orchestration
 description: Más información sobre las limitaciones de Journey Orchestration
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Beginner
 exl-id: fef039ae-c04d-4198-a082-4be27710255f
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '638'
 ht-degree: 60%
@@ -59,7 +47,6 @@ Estas son las limitaciones relacionadas con el uso de Journey Orchestration.
 
 * La actividad **Calificación de segmentos** no se puede usar junto con la mensajería transaccional de Adobe Campaign Standard debido a restricciones de rendimiento. Ver [Descripción del producto de Adobe Campaign Standard](https://helpx.adobe.com/es/legal/product-descriptions/campaign-standard.html). 
  
-
 ## Limitaciones de acciones personalizadas
 
 * La URL de acción personalizada no admite parámetros dinámicos. 
@@ -68,17 +55,14 @@ Estas son las limitaciones relacionadas con el uso de Journey Orchestration.
 * No se permiten direcciones IP. 
 * Las direcciones internas de Adobe (.adobe.) no están permitidas.
  
-
 ## Limitaciones de acciones de Adobe Campaign
 
 * La mensajería transaccional de Adobe Campaign Standard tiene una escala de 50 000 mensajes por hora como máximo entre canales para una instancia determinada. Ver [Descripción del producto de Adobe Campaign Standard](https://helpx.adobe.com/es/legal/product-descriptions/campaign-standard.html). 
  
-
 ## Limitaciones de eventos
 
 * En el caso de los eventos generados por el sistema, los datos de streaming utilizados para iniciar un recorrido de cliente deben configurarse primero en Journey Orchestration para obtener un ID de orquestación único. Este ID de orquestación debe añadirse a la carga útil de streaming que llega a Adobe Experience Platform. Esta limitación no se aplica a los eventos basados en reglas.
  
-
 ## Limitaciones de fuentes de datos
 
 * Las fuentes de datos externas se pueden aprovechar dentro de un recorrido de cliente para buscar datos externos en tiempo real. Estas fuentes deben utilizarse mediante la API de REST, admiten JSON y pueden gestionar el volumen de solicitudes.

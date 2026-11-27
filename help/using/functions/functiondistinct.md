@@ -3,11 +3,8 @@ product: adobe campaign
 title: distinct
 description: Obtenga información acerca de la función distinct
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: Developer
-level: Experienced
 exl-id: 034e4d77-2f0e-4117-9fd4-b9e35ef71a39
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '152'
 ht-degree: 7%

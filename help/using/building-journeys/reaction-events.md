@@ -3,11 +3,8 @@ product: adobe campaign
 title: Eventos de reacciones
 description: Más información sobre los eventos de reacción
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2f2a2905-1521-48d9-b593-9b31238282a5
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '476'
 ht-degree: 13%
@@ -47,7 +44,7 @@ Estos son los pasos para configurar los eventos de reacción:
 >
 >Los eventos de reacción no pueden rastrear acciones de correo electrónico, SMS o push que se produzcan en un recorrido diferente.
 >
->Los eventos de reacción rastrean los clics en vínculos del tipo &quot;rastreados&quot; (consulte esta [página](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html?lang=es#about-tracked-urls)). No se tienen en cuenta los vínculos de baja de suscripción y de página espejo.
+>Los eventos de reacción rastrean los clics en vínculos del tipo &quot;rastreados&quot; (consulte esta [página](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html#about-tracked-urls)). No se tienen en cuenta los vínculos de baja de suscripción y de página espejo.
 
 >[!IMPORTANT]
 >

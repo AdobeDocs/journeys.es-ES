@@ -3,11 +3,8 @@ product: adobe campaign
 title: Administración de husos horarios
 description: Obtenga información acerca de la administración de husos horarios
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: c0e67849-caa0-4045-94ed-38e483054e1d
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '335'
 ht-degree: 23%

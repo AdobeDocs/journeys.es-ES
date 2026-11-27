@@ -3,11 +3,8 @@ product: adobe campaign
 title: Finalización de un recorrido
 description: Obtenga información sobre cómo finalizar un recorrido
 badge: label="Heredado" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2d1b9d6b-0a53-436c-b251-ce77cb931aaa
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '412'
 ht-degree: 18%
