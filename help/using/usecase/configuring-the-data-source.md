@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Configuración de la fuente de datos
 description: Obtenga información sobre cómo configurar la fuente de datos para el caso de uso simple de recorrido
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 31%
+source-wordcount: '195'
+ht-degree: 32%
 ---
 # Configuración de la fuente de datos{#concept_ax3_bcy_w2b}
 

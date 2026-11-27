@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Actualización de perfil
 description: Actualización de perfil
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: eaf2c795-0920-4b9c-9f06-801e43c1844b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '399'
 ht-degree: 16%
-
 ---
-
 # Actualización de perfil {#update-profile}
 
 

@@ -5,9 +5,10 @@ description: Aprenda a aprovechar las puntuaciones de fatiga en recorrido
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Heredado" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '263'
 ht-degree: 7%
 ---
 
@@ -17,7 +18,7 @@ Este caso de uso le mostrará cómo aprovechar las puntuaciones de fatiga para e
 
 >[!NOTE]
 >
->La capacidad de puntuación de fatiga predictiva solo está disponible para los clientes que usan [Adobe Experience Platform Data Connector](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html?lang=es).
+>La capacidad de puntuación de fatiga predictiva solo está disponible para los clientes que usan [Adobe Experience Platform Data Connector](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html).
 
 ## Configuración del evento {#section_ptb_ws1_ffb}
 

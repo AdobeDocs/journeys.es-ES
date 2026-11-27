@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Prueba del recorrido
 description: Obtenga información sobre las pruebas de recorrido
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: be413905-0631-4229-a954-80a92651206d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1641'
+source-wordcount: '1642'
 ht-degree: 10%
-
 ---
-
 # Prueba del recorrido{#testing_the_journey}
 
 
@@ -26,7 +25,7 @@ ht-degree: 10%
 
 Antes de poder probar el recorrido, debe resolver todos los errores. Consulte [esta sección](../about/troubleshooting.md#section_h3q_kqk_fhb).
 
-Puede probar el recorrido antes de su publicación mediante perfiles de prueba. Esto permite analizar el flujo de los particulares en el recorrido y solucionar los problemas antes de la publicación.
+Puede probar el recorrido antes de su publicación mediante perfiles de prueba. Esto permite analizar el flujo de las personas en el recorrido y solucionar los problemas antes de la publicación.
 
 Solo los perfiles de prueba pueden introducir un recorrido en el modo de prueba. Puede crear un nuevo perfil de prueba o convertir un perfil existente en un perfil de prueba. Consulte esta [sección](../building-journeys/creating-test-profiles.md).
 

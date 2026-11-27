@@ -5,13 +5,12 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 07d25f8e-0065-4410-9895-ffa15d6447bb
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="Heredado" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1341'
+source-wordcount: '1342'
 ht-degree: 6%
-
 ---
-
 # Ejemplos de consultas{#query-examples}
 
 

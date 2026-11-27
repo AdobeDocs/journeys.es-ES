@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Acerca del editor de expresiones avanzadas
 description: Aprenda a crear expresiones avanzadas
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '601'
+source-wordcount: '602'
 ht-degree: 84%
 ---
 # Acerca del editor de expresiones avanzadas {#concept_uyj_trt_52b}
@@ -45,7 +46,7 @@ _Interfaz avanzada del editor de expresiones_
 
 El editor de expresiones avanzadas se puede utilizar para lo siguiente:
 
-* crear [condiciones avanzadas &#x200B;](../building-journeys/condition-activity.md#about_condition) en fuentes de datos e información de evento
+* crear [condiciones avanzadas ](../building-journeys/condition-activity.md#about_condition) en fuentes de datos e información de evento
 * definir [actividades de espera personalizadas](../building-journeys/wait-activity.md#custom)
 * definir asignación de parámetros de acción
 

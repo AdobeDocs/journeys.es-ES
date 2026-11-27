@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Acerca del caso de uso simple
 description: Descubra más información sobre el caso de uso sencillo del recorrido
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '237'
 ht-degree: 36%
 ---
 # Acerca del caso de uso simple{#concept_grh_vby_w2b}

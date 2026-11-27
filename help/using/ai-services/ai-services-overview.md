@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Información general del servicio AI
 description: Información general del servicio AI
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '139'
+source-wordcount: '140'
 ht-degree: 58%
 ---
 # Acerca de la integración de inteligencia artificial {#ai-overview}
@@ -36,7 +37,7 @@ ht-degree: 58%
 
 La integración con servicios inteligentes le permite aprovechar el poder de la inteligencia artificial y el aprendizaje automático en casos prácticos de experiencias del cliente. Esto permite a analistas de marketing formular predicciones concretas de las necesidades de una compañía mediante configuraciones de negocio sin necesidad de tener experiencia en la ciencia de datos.
 
-Para obtener más información sobre servicios inteligentes, consulte la [documentación](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/home.html?lang=es).
+Para obtener más información sobre servicios inteligentes, consulte la [documentación](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/home.html).
 
 Esta integración le permite aprovechar las predicciones de los clientes, consulte [Aprovechamiento de la inteligencia artificial aplicada al cliente](../ai-services/leveraging-customer-ai.md)
 

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Métricas y dimensiones
 description: Obtenga información sobre las dimensiones y métricas disponibles para Journey Orchestration
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1089'
+source-wordcount: '1090'
 ht-degree: 8%
 ---
 # Métricas y dimensiones {#concept_rfj_wpt_52b}

@@ -2,14 +2,15 @@
 product: adobe campaign
 title: Eventos generales
 description: Más información sobre los eventos generales
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2951928b-baaa-47cd-8142-625bd4a33ecc
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '93'
-ht-degree: 83%
+source-wordcount: '94'
+ht-degree: 84%
 ---
 # Eventos generales {#section_ofg_jss_dgb}
 

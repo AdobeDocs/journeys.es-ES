@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Uso de acciones de Adobe Campaign
 description: Más información sobre las acciones de Adobe Campaign
+badge: label="Heredado" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: b2e5c333-d0d8-4fe1-a6b8-5f2e6b3624a4
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '979'
+source-wordcount: '980'
 ht-degree: 11%
 ---
 # Uso de Adobe Campaign Standard {#using_campaign_action}
